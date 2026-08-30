@@ -6,12 +6,6 @@
   </p>
 </p>
 
-<p align="center">
-  <a href="https://www.launchsystemlab.com/email-lead-extractor">
-    <img src="https://img.shields.io/badge/Download%20Free-Official%20Website-blue?style=for-the-badge" alt="Download Free">
-  </a>
-</p>
-
 ---
 
 ## What is Email Lead Extractor?
